@@ -1,9 +1,20 @@
 @import "tailwindcss";
 
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
 }
+
+/* html {
+  scroll-behavior: smooth;
+} */
+/* html, body {
+  overflow-x: hidden;
+    scroll-behavior: smooth;
+
+} */
+
 
 @theme inline {
   --color-background: var(--background);
@@ -19,8 +30,15 @@
   }
 }
 
-body {
-  background: var(--background);
+html, body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden !important;
+    scroll-behavior: smooth;
+    width: 100%;
+    max-width: 100%;
+
+}
+* {
+  box-sizing: border-box;
 }
